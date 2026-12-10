@@ -1,0 +1,8 @@
+/target/
+/data/
+.env
+*.mp3
+*.wav
+*.m4a
+.idea/
+.vscode/
